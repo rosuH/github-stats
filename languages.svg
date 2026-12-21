@@ -235,10 +235,10 @@ div.ellipsis {
   background-color: #384d54; 
   width: 0.001%;
 " class="progress-item"></span><span style="
-  background-color: #4f87c4; 
+  background-color: #d0b68c; 
   width: 0.000%;
 " class="progress-item"></span><span style="
-  background-color: #d0b68c; 
+  background-color: #4f87c4; 
   width: 0.000%;
 " class="progress-item"></span><span style="
   background-color: #34EB6B; 
@@ -803,22 +803,6 @@ div.ellipsis {
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
-      style="fill: #4f87c4;" 
-      viewBox="0 0 16 16" 
-      version="1.1" 
-      width="16" 
-      height="16"
-  ><path 
-      fill-rule="evenodd" 
-      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
-  ></path></svg>
-  <span class="lang">V</span>
-  <span class="percent">0.00%</span>
-</li>
-<li style="animation-delay: 5400ms;">
-  <svg 
-      xmlns="http://www.w3.org/2000/svg" 
-      class="octicon"
       style="fill: #d0b68c;" 
       viewBox="0 0 16 16" 
       version="1.1" 
@@ -829,6 +813,22 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Coq</span>
+  <span class="percent">0.00%</span>
+</li>
+<li style="animation-delay: 5400ms;">
+  <svg 
+      xmlns="http://www.w3.org/2000/svg" 
+      class="octicon"
+      style="fill: #4f87c4;" 
+      viewBox="0 0 16 16" 
+      version="1.1" 
+      width="16" 
+      height="16"
+  ><path 
+      fill-rule="evenodd" 
+      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
+  ></path></svg>
+  <span class="lang">V</span>
   <span class="percent">0.00%</span>
 </li>
 <li style="animation-delay: 5550ms;">
